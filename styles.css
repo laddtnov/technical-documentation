@@ -1,0 +1,132 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  color: #1a202c;
+  background-color: #ffffff;
+}
+
+
+#navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 280px;
+  height: 100vh;
+  background-color: #f8fafc; 
+  border-right: 1px solid #e2e8f0;
+  overflow-y: auto;
+  padding: 0;
+}
+
+#navbar header {
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 30px 20px;
+  color: #2d3748;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  display: block;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: #4a5568;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #edf2f7;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #edf2f7;
+  color: #3182ce; 
+  padding-left: 30px;
+}
+
+#main-doc {
+  margin-left: 300px;
+  padding: 50px 80px;
+  max-width: 1000px;
+}
+
+.main-section {
+  margin-bottom: 60px;
+}
+
+.main-section header {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a202c;
+  
+}
+
+.main-section p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #4a5568;
+}
+
+code {
+  display: block;
+  background-color: #1a202c; 
+  color: #e2e8f0;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  border-left: 4px solid #3182ce;
+}
+
+ul {
+  margin: 20px 0;
+  padding-left: 25px;
+  list-style-type: none;
+}
+
+li {
+  margin-bottom: 12px;
+  position: relative;
+  color: #4a5568;
+}
+
+li::before {
+  content: "•";
+  color: #3182ce;
+  font-weight: bold;
+  display: inline-block; 
+  width: 1em;
+  margin-left: -1em;
+}
+
+
+@media (max-width: 768px) {
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  #main-doc {
+    margin-left: 0;
+    padding: 30px 20px;
+  }
+
+  .main-section header {
+    font-size: 1.5rem;
+  }
+}
